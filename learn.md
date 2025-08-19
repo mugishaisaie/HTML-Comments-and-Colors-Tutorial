@@ -1,5 +1,6 @@
 # today's lesson : HTML COMMENTS AND COLORS
 
+subscribe for more lessons [https://www.youtube.com/@mugishaisaie1]
 
 ## 1. HTML Comments
 
